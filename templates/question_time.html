@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>コーヒー診断 - 時間帯の選択</title>
+    <meta name="description" content="あなたにぴったりなコーヒーを見つけるための診断ツール" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/globals.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <main class="screen">
+        <section class="div">
+            <img class="rectangle" src="{{ url_for('static', filename='img/Rectangle-1.png') }}" alt="コーヒー豆の背景画像" />
+            <div class="content-container">
+                <h1 class="question-title">今の時間帯を選んでください</h1>
+                <form method="POST" class="options-form">
+                    <button name="time" value="朝" class="start-button">
+                        <span class="text-wrapper">朝</span>
+                    </button>
+                    <button name="time" value="昼" class="start-button">
+                        <span class="text-wrapper">昼</span>
+                    </button>
+                    <button name="time" value="夜" class="start-button">
+                        <span class="text-wrapper">夜</span>
+                    </button>
+                </form>
+            </div>
+            <img class="img" src="{{ url_for('static', filename='img/Rectangle-5.png') }}" alt="コーヒーカップの装飾画像" />
+        </section>
+    </main>
+</body>
+</html>

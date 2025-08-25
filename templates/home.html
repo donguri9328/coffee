@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta charset="utf-8" />
+        <title>コーヒー診断 - 今日のあなたにぴったりなコーヒーを探しましょう</title>
+        <meta name="description" content="あなたにぴったりなコーヒーを見つけるための診断ツール" />
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/globals.css') }}">
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    </head>
+    <body>
+        <main class="screen">
+            <section class="div">
+                <img class="rectangle" src="{{ url_for('static', filename='img/Rectangle-1.png') }}" alt="コーヒー豆の背景画像" />
+            <div class="content-container">
+                    <img class="image" src="{{ url_for('static', filename='img/image.png') }}" alt="今日のあなたにぴったりなコーヒー探しましょう" />
+                    <img class="label" src="{{ url_for('static', filename='img/image-2.png') }}" alt="ラベル画像">
+                    <div class="button-group">
+                        <a href="{{ url_for('question_time') }}">
+                            <button class="start-button" type="button" aria-label="診断を始める">
+                                <span class="text-wrapper">診断を始める</span>
+                            </button>
+                        </a>
+                    </div>
+                </div>
+                <img class="img" src="{{ url_for('static', filename='img/Rectangle-5.png') }}" alt="コーヒーカップの装飾画像" />
+            </section>
+        </main>
+    </body>
+</html>

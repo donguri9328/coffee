@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: #fdffea;
+}
+
+.screen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    min-height: 100vh;
+}
+
+.div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 1440px;
+    position: relative;
+}
+
+.rectangle, .img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.rectangle {
+    height: auto;
+}
+
+.img {
+    height: auto;
+}
+
+.content-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.image {
+    max-width: 90%;
+    height: auto;
+}
+
+.label {
+    max-width: 90%;
+    height: auto;
+    margin-top: 20px;
+}
+
+.button-group {
+    margin-top: 40px;
+}
+
+.question-title {
+    font-family: "Roboto-SemiBoldItalic", Helvetica;
+    font-weight: 600;
+    font-style: italic;
+    color: #000000;
+    font-size: 48px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+
+.options-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; /* ボタン間の間隔 */
+}
+
+.start-button {
+    width: 393px;
+    height: 148px;
+    background-image: url('{{ url_for('static', filename='img/Rectangle-2.png') }}');
+    background-size: 100% 100%;
+    border: none;
+    cursor: pointer;
+    transition:transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.start-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.3);
+}
+
+.start-button:active {
+    transform: translateY(0);
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.start-button:focus-visible {
+    outline: 2px solid #4a90e2;
+    outline-offset: 2px;
+}
+
+.text-wrapper {
+    font-family: "Roboto-SemiBoldItalic", Helvetica;font-weight: 600;
+    font-style: italic;
+    color: #000000;
+    font-size: 48px; text-align: center;
+    letter-spacing: 0;
+}

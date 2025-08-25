@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>コーヒーおすすめ結果</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>☕ あなたのコーヒーおすすめ結果</h1>
+
+    <h2>🔎 推定された味の好みスコア</h2>
+    <ul>
+        {% for key, value in user_scores.items() %}
+            <li>{{ key }}: {{ value }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>🏆 あなたに最もおすすめのコーヒー</h2>
+    <div class="top1">
+        <p><strong>{{ top1['商品名'] }}</strong>（重み付き類似度: {{ "%.2f"|format(top1['similarity']) }}）</p>
+        <p>苦味: {{ top1['苦味'] }} / 酸味: {{ top1['酸味'] }} / 甘み: {{ top1['甘み'] }} / コク: {{ top1['コク'] }} / 香り: {{ top1['香り'] }}</p>
+        <p>説明: {{ top1['商品説明'] }}</p>
+    </div>
+
+    <h2>📌 このコーヒーに近い他のおすすめ</h2>
+    <ul>
+        {% for row in top_similar.itertuples() %}
+            <li>
+                <strong>{{ row.商品名 }}</strong>（類似度: {{ "%.2f"|format(row.similarity) }}）<br>
+                苦味: {{ row.苦味 }} / 酸味: {{ row.酸味 }} / 甘み: {{ row.甘み }} / コク: {{ row.コク }} / 香り: {{ row.香り }}<br>
+                説明: {{ row.商品説明 }}
+            </li>
+        {% endfor %}
+    </ul>
+    <h2>おすすめの飲み方: カフェオレ</h2>
+
+    <p><a href="/">最初に戻る</a></p>
+</body>
+</html>

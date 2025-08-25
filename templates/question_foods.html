@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>コーヒー診断 - 食べ物の選択</title>
+    <meta name="description" content="あなたにぴったりなコーヒーを見つけるための診断ツール" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/globals.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <main class="screen">
+        <section class="div">
+            <img class="rectangle" src="{{ url_for('static', filename='img/Rectangle-1.png') }}" alt="コーヒー豆の背景画像" />
+            <div class="content-container">
+                <h1 class="question-title">今は何が食べたいですか？</h1>
+                <form method="POST" class="options-form">
+                    <button name="foods" value="カルボナーラ" class="start-button">
+                        <span class="text-wrapper">カルボナーラ</span>
+                    </button>
+                    <button name="foods" value="寿司" class="start-button">
+                        <span class="text-wrapper">寿司</span>
+                    </button>
+                    <button name="foods" value="サラダ" class="start-button">
+                        <span class="text-wrapper">サラダ</span>
+                    </button>
+                    <button name="foods" value="ステーキ" class="start-button">
+                        <span class="text-wrapper">ステーキ</span>
+                    </button>
+                </form>
+            </div>
+            <img class="img" src="{{ url_for('static', filename='img/Rectangle-5.png') }}" alt="コーヒーカップの装飾画像" />
+        </section>
+    </main>
+</body>
+</html>

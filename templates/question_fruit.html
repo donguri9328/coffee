@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>コーヒー診断 - フルーツの選択</title>
+    <meta name="description" content="あなたにぴったりなコーヒーを見つけるための診断ツール" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/globals.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <main class="screen">
+        <section class="div">
+            <img class="rectangle" src="{{ url_for('static', filename='img/Rectangle-1.png') }}" alt="コーヒー豆の背景画像" />
+            <div class="content-container">
+                <h1 class="question-title">どんなフルーツが好きですか？</h1>
+                <form method="POST" class="options-form">
+                    <button name="fruit" value="オレンジ" class="start-button">
+                        <span class="text-wrapper">オレンジ</span>
+                    </button>
+                    <button name="fruit" value="バナナ" class="start-button">
+                        <span class="text-wrapper">バナナ</span>
+                    </button>
+                    <button name="fruit" value="いちご" class="start-button">
+                        <span class="text-wrapper">いちご</span>
+                    </button>
+                </form>
+            </div>
+            <img class="img" src="{{ url_for('static', filename='img/Rectangle-5.png') }}" alt="コーヒーカップの装飾画像" />
+        </section>
+    </main>
+</body>
+</html>
